@@ -1,5 +1,4 @@
 # money-skills
-# money-skills
 
 A small library of personal finance decision skills.
 
@@ -9,7 +8,7 @@ The first skill in this repo is **Money as Freedom** - a practical framework for
 
 | Skill | Purpose | File |
 |---|---|---|
-| `money-as-freedom` | Evaluate investments, purchases, job changes, real estate decisions, debt, liquidity, and other money choices without optimizing for net worth alone. | `SKILL.md` |
+| `money-as-freedom` | Evaluate investments, purchases, job changes, real estate decisions, debt, liquidity, and other money choices without optimizing for net worth alone. | [`skills/money-as-freedom/SKILL.md`](skills/money-as-freedom/SKILL.md) |
 
 ## Core idea
 
@@ -51,6 +50,23 @@ Before a major financial decision, ask:
 7. Would I still do this if I had no one to impress?
 
 If too many answers are unclear, do not act. Restraint is a valid financial decision.
+
+## Repository layout
+
+```text
+money-skills/
+├── README.md
+├── SKILL.md
+└── skills/
+    └── money-as-freedom/
+        └── SKILL.md
+```
+
+The root `SKILL.md` is kept for convenience. The canonical skill location is:
+
+```text
+skills/money-as-freedom/SKILL.md
+```
 
 ## Anti-patterns
 
